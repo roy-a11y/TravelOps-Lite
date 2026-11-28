@@ -1,12 +1,12 @@
 # TravelOps Lite code quality and security audit
 
-Audit date: 27 November 2026. Scope: existing local Streamlit portfolio project.
+Audit date: 27 November 2026. Scope: existing local Streamlit portfolio project. This is a historical audit record; current verification status is maintained in [TESTING.md](TESTING.md).
 
 ## Outcome and data protection
 
 The five-page UI, rule classifier, runtime stack and existing datasets were preserved. This is a tested local demonstration, not a claim of complete security or production readiness. No deployment to TravClan occurred.
 
-The project and parent directories are not Git repositories (`git status` returned "not a git repository"). There were no tracked changes to stage or reset. Existing files were inspected and edited in place. No Git repository was created or published.
+The original audit was conducted before the first public release. The project is now a Git repository with a public GitHub release; this report does not claim that the historical audit itself performed that publication.
 
 Before changes, all four CSV files were copied to `backups/audit-20261127-211720/data/`. The migration also made a separate timestamped ticket backup. A field-by-field comparison confirmed all original values remain: **51 bookings, 16 tickets, 20 classification cases**. Booking, test-label and benchmark files also match their original bytes. The ticket file has only one additional column, `resolved_at`, blank for all historical records. No historical resolution timestamp was invented. The benchmark file still contains **zero observations**.
 
@@ -75,11 +75,12 @@ Ruff lint passed with no suppressed findings. Ruff formatting checks passed for 
 - `data/tickets.csv`: backward-compatible empty `resolved_at` column only.
 - `.streamlit/config.toml`, `.gitignore`, `requirements.txt`: local-only server, error display, exclusions, API-compatible minimums.
 - New `requirements-dev.txt`, `pyproject.toml`, `tests/test_regressions.py` and this report; updated `README.md`.
+- Later release documentation: `ARCHITECTURE.md`, `API_REFERENCE.md`, `CONFIGURATION.md`, `DATA_DICTIONARY.md`, and `TESTING.md`.
 
 ## Remaining limits and publishing recommendation
 
 CSV is not appropriate for production-scale concurrent access. Atomicity is per file, not across a paired seed reset; originals are backed up for recovery. External edits and sync services can bypass locks. There is no authentication, access control, encryption at rest, immutable audit trail or retained ticket-resolution history. Some migrated records lack historical timing evidence. The rule classifier has keyword ambiguities and is only evaluated on a small synthetic set. Automated UI checks do not substitute for cross-browser visual testing or penetration testing.
 
-The source is suitable for a portfolio demonstration after reviewing the data you intend to publish. The initial release is publicly available at [GitHub](https://github.com/roy-a11y/TravelOps-Lite), and the public Streamlit endpoint is [live](https://travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app/). The endpoint returned HTTP 200 on 28 November 2026; this does not replace interactive visual and feature checks. Continue to exclude local backups and environments, keep the all-rights-reserved license, and do not present the app as production-ready or deployed at TravClan.
+The source is suitable for a portfolio demonstration after reviewing the data you intend to publish. The initial release is publicly available at [GitHub](https://github.com/roy-a11y/TravelOps-Lite), and the public Streamlit endpoint is [live](https://travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app/). The endpoint returned HTTP 200 on 28 November 2026; this does not replace interactive visual and feature checks. Continue to exclude local backups and environments, keep the MIT License, and do not present the app as production-ready or deployed at TravClan.
 
 For future production deployment, evaluate a transactional database, authentication/roles, audited ticket transitions, managed backups, exact travel timestamps, a broader independently labelled evaluation dataset and repeatable dependency scanning. None of that infrastructure was introduced in this audit.
