@@ -2,7 +2,7 @@
 
 ## Release status
 
-This guide prepares a future deployment. It does not confirm that a GitHub repository or Streamlit app has been created.
+The public repository and Streamlit Community Cloud deployment are live. The deployed endpoint is [travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app](https://travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app/). It returned HTTP 200 on 28 November 2026. This is availability evidence only; repeat the interactive checklist after a future deployment.
 
 ## Deployment settings
 
@@ -12,7 +12,7 @@ This guide prepares a future deployment. It does not confirm that a GitHub repos
 | Branch | `main` |
 | Main file | `app.py` |
 | Python | `3.12` selected in Advanced settings |
-| Preferred subdomain | `travelops-lite` if available |
+| Deployed URL | `https://travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app/` |
 | Hosting | Streamlit Community Cloud free tier |
 
 ## Manual deployment steps
@@ -21,7 +21,7 @@ This guide prepares a future deployment. It does not confirm that a GitHub repos
 2. Select **Create app** and choose `roy-a11y/travelops-lite`, branch `main`, and `app.py`.
 3. Open **Advanced settings** and select Python 3.12. Do not add `TRAVELOPS_ALLOW_WRITES` or any secret; no environment variables are required.
 4. Choose `travelops-lite` only if the subdomain field confirms it is available, then click **Deploy**.
-5. Wait for the build log to finish. Copy the actual `.streamlit.app` URL and provide it for post-deployment verification.
+5. Wait for the build log to finish, then complete the post-deployment checks below.
 
 ## Public-demo safety
 

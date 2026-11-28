@@ -103,7 +103,7 @@ This repository is prepared for Streamlit Community Cloud using the `main` branc
 
 Community Cloud is Debian Linux, so the application avoids Windows-specific package dependencies and uses `pathlib` paths. The Community Cloud platform currently overrides some server options, including XSRF configuration. Local `config.toml` keeps CORS and XSRF protections enabled; public demo mode removes anonymous write operations as an additional safeguard. See [deployment guide](docs/DEPLOYMENT.md) for the manual browser steps.
 
-The intended live URL, if the preferred subdomain is available after deployment, is `https://travelops-lite.streamlit.app`. This is a target only; it is not a verified deployment URL yet.
+Live demo: [travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app](https://travelops-lite-r2hz9pcd5xoysyfmekxgbc.streamlit.app/). The public endpoint returned HTTP 200 during release verification on 28 November 2026. Interactive browser checks should also be repeated after future deployments.
 
 ## Important limitations
 
