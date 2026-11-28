@@ -1,20 +1,23 @@
 # Testing evidence
 
-## Latest verification attempt - 28 November 2026
+## Final engineering verification - 28 November 2026
 
 | Check | Result | Evidence |
 | --- | --- | --- |
+| Python runtime | Passed | `.venv\\Scripts\\python.exe` uses CPython 3.12.10. |
+| Dependency installation | Passed | Runtime and development requirements installed with prebuilt wheels; `pip check` reported no broken requirements. |
+| Pytest | Passed | **46 passed, 0 failed, 0 skipped** in 6.26 seconds. |
 | Ruff lint | Passed | `ruff check .` returned `All checks passed!`. |
-| Ruff formatting | Passed | `ruff format --check .` reported 16 files already formatted. |
+| Ruff formatting | Passed | `ruff format --check .` reported 17 files already formatted. |
 | Python syntax compilation | Passed | `python -m py_compile app.py utils.py evaluation.py seed_data.py` completed without output. |
-| Pytest | Not executed | The checked-in `.venv` launcher points to a Python 3.14 executable that this environment cannot execute (`Access is denied`). No new test count is claimed. |
-| Bandit | Not executed | The same broken virtual-environment launcher prevents it starting. |
-| pip-audit | Not executed | The same broken virtual-environment launcher prevents it starting. |
+| Bandit | Findings reviewed | 2 low-severity, high-confidence B311 findings in `seed_data.py` for deterministic `random.Random`; 0 medium and 0 high. No finding was suppressed. |
+| pip-audit | Passed | `No known vulnerabilities found`. |
+| Streamlit startup | Passed | Temporary local server on port 8504 returned health `200 ok`; `/` returned HTTP 200 and a Streamlit shell. |
 | Local Markdown links | Passed | Relative links resolve to tracked repository files. |
 | Public Markdown links | Passed | GitHub repository, Streamlit app, and Streamlit Community Cloud URLs each returned HTTP 200. |
 | Mermaid diagrams | Source checked | The diagrams use standard Mermaid flowchart/sequence syntax; visually review them in GitHub after publishing. |
 
-The code-quality audit records a historical local run of **46 passing Pytest tests and zero failures** on 27 November 2026. It is historical evidence, not a replacement for rerunning tests after repairing the environment.
+The old Python 3.14 virtual environment referenced an inaccessible base interpreter. It was safely replaced with a project-local Python 3.12 virtual environment. Source files, datasets, documentation, Git history, and the Cloud deployment were not changed during that repair.
 
 ## Run checks in a working environment
 

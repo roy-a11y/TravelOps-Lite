@@ -62,7 +62,8 @@ Never set this variable in Streamlit Community Cloud.
 
 - `data/benchmark_results.csv` has **0** saved observations. This project makes no measured time-saving claim.
 - The included synthetic classification set has 20 cases; the current keyword rules match 19 expected categories (95.0%). This is a small rule test, not AI-model or real-world performance evidence.
-- CSV storage, no authentication, date-only travel fields, and keyword matching make this a portfolio MVP—not a production travel system.
+- Final local verification on Python 3.12.10: 46 Pytest tests passed; pip-audit found no known dependency vulnerabilities. See the [testing evidence](docs/TESTING.md).
+- CSV storage, no authentication, date-only travel fields, and keyword matching make this a portfolio MVP, not a production travel system.
 
 ## Documentation
 
@@ -70,7 +71,7 @@ Never set this variable in Streamlit Community Cloud.
 - [Configuration and deployment](docs/CONFIGURATION.md)
 - [API reference](docs/API_REFERENCE.md)
 - [Data dictionary](docs/DATA_DICTIONARY.md)
-- [Testing evidence](docs/TESTING.md)
+- [Testing evidence](docs/TESTING.md) and [testing guide](docs/TESTING_GUIDE.md)
 - [Security policy](SECURITY.md) and [security/code-quality audit](docs/CODE_QUALITY_REPORT.md)
 - [Deployment guide](docs/DEPLOYMENT.md), [contributing guidance](CONTRIBUTING.md), and [change log](CHANGELOG.md)
 

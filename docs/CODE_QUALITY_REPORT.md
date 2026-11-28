@@ -8,6 +8,19 @@ The five-page UI, rule classifier, runtime stack and existing datasets were pres
 
 The original audit was conducted before the first public release. The project is now a Git repository with a public GitHub release; this report does not claim that the historical audit itself performed that publication.
 
+## Final engineering verification - 28 November 2026
+
+The local virtual environment was rebuilt after its old Python 3.14 base interpreter became inaccessible. A user-local CPython 3.12.10 installation created `.venv\\Scripts\\python.exe`; the existing Python 3.14/MSYS installation was left unchanged and system PATH was not modified. Runtime and development dependencies installed with prebuilt wheels, and `pip check` found no broken requirements.
+
+- Pytest: **46 passed, 0 failed, 0 skipped** (6.26 seconds).
+- Ruff lint and formatting checks: passed; 16 files formatted.
+- Python compilation: `app.py`, `utils.py`, `evaluation.py`, and `seed_data.py` compiled successfully.
+- Streamlit: a temporary server on port 8504 returned `200 ok` from `/_stcore/health`; the home page also returned HTTP 200 with a Streamlit shell.
+- pip-audit: no known dependency vulnerabilities.
+- Bandit: 2 low-severity, high-confidence B311 findings, 0 medium, 0 high. Both identify the intentionally deterministic `random.Random` calls in `seed_data.py`; they support reproducible synthetic data and are not used for secrets or security-sensitive values. They were not suppressed.
+
+No application-source, dataset, benchmark, or deployment changes were needed or made during this verification. See [TESTING.md](TESTING.md) and [TESTING_GUIDE.md](TESTING_GUIDE.md) for the current commands and results.
+
 Before changes, all four CSV files were copied to `backups/audit-20261127-211720/data/`. The migration also made a separate timestamped ticket backup. A field-by-field comparison confirmed all original values remain: **51 bookings, 16 tickets, 20 classification cases**. Booking, test-label and benchmark files also match their original bytes. The ticket file has only one additional column, `resolved_at`, blank for all historical records. No historical resolution timestamp was invented. The benchmark file still contains **zero observations**.
 
 ## Findings and fixes
