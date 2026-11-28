@@ -1,0 +1,97 @@
+ticket_id,booking_id,customer_name,complaint_text,complaint_category,priority,suggested_action,suggested_response,ticket_status,created_at,updated_at,resolved_at
+TKT-2001,BKG-1028,Kabir Shah,The hotel supplier has not confirmed the room.,Supplier Delay,High,Contact the supplier operations queue and record the confirmation deadline.,"Dear Kabir Shah,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-24 19:57:36,2026-11-24 19:57:36,
+TKT-2002,BKG-1022,Arjun Nair,My voucher has not arrived yet.,Voucher Delay,Medium,Check voucher generation status and send for supplier follow-up if pending.,"Dear Arjun Nair,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Resolved,2026-11-25 13:57:36,2026-11-25 13:57:36,
+TKT-2003,BKG-1003,Reyansh Gupta,The hotel supplier has not confirmed the room.,Supplier Delay,High,Contact the supplier operations queue and record the confirmation deadline.,"Dear Reyansh Gupta,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",In Progress,2026-11-26 07:57:36,2026-11-26 07:57:36,
+TKT-2004,BKG-1016,Kabir Shah,Can you share the final itinerary?,Voucher Delay,Medium,Check voucher generation status and send for supplier follow-up if pending.,"Dear Kabir Shah,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-25 13:57:36,2026-11-25 13:57:36,
+TKT-2005,BKG-1048,Anaya Iyer,Please request a refund due to cancellation.,Refund Request,High,Review cancellation terms and route the request to the refunds team.,"Dear Anaya Iyer,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-26 16:57:36,2026-11-26 16:57:36,
+TKT-2006,BKG-1026,Kabir Shah,I was charged twice for my booking.,Payment Issue,High,Verify the payment reference with finance before any booking change.,"Dear Kabir Shah,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",In Progress,2026-11-27 01:57:36,2026-11-27 01:57:36,
+TKT-2007,BKG-1018,Reyansh Gupta,Can you share the final itinerary?,Voucher Delay,Medium,Check voucher generation status and send for supplier follow-up if pending.,"Dear Reyansh Gupta,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Escalated,2026-11-27 15:57:36,2026-11-27 15:57:36,
+TKT-2008,BKG-1042,Aarav Mehta,My flight booking failed after payment.,Payment Issue,High,Verify the payment reference with finance before any booking change.,"Dear Aarav Mehta,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-25 13:57:36,2026-11-25 13:57:36,
+TKT-2009,BKG-1036,Diya Kapoor,The hotel supplier has not confirmed the room.,Supplier Delay,High,Contact the supplier operations queue and record the confirmation deadline.,"Dear Diya Kapoor,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",In Progress,2026-11-26 07:57:36,2026-11-26 07:57:36,
+TKT-2010,BKG-1050,Kabir Shah,Please request a refund due to cancellation.,Refund Request,High,Review cancellation terms and route the request to the refunds team.,"Dear Kabir Shah,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-27 15:57:36,2026-11-27 15:57:36,
+TKT-2011,BKG-1034,Tara Bose,Can you share the final itinerary?,Voucher Delay,Medium,Check voucher generation status and send for supplier follow-up if pending.,"Dear Tara Bose,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-26 07:57:36,2026-11-26 07:57:36,
+TKT-2012,BKG-1027,Tara Bose,I was charged twice for my booking.,Payment Issue,High,Verify the payment reference with finance before any booking change.,"Dear Tara Bose,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-27 15:57:36,2026-11-27 15:57:36,
+TKT-2013,BKG-1021,Anaya Iyer,I was charged twice for my booking.,Payment Issue,High,Verify the payment reference with finance before any booking change.,"Dear Anaya Iyer,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-26 16:57:36,2026-11-26 16:57:36,
+TKT-2014,BKG-1019,Kabir Shah,The hotel supplier has not confirmed the room.,Supplier Delay,High,Contact the supplier operations queue and record the confirmation deadline.,"Dear Kabir Shah,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Resolved,2026-11-27 01:57:36,2026-11-27 01:57:36,
+TKT-2015,BKG-1008,Tara Bose,Can you share the final itinerary?,Voucher Delay,Medium,Check voucher generation status and send for supplier follow-up if pending.,"Dear Tara Bose,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Resolved,2026-11-27 11:57:36,2026-11-27 11:57:36,
+TKT-2016,BKG-1049,Isha Verma,I have not received my voucher.,Voucher Delay,Medium,Check voucher generation status and send for supplier follow-up if pending.,"Dear Isha Verma,
+
+Thank you for contacting TravelOps. We have logged your request and our operations team is reviewing it. We will update you after the next operational check.
+
+Regards,
+TravelOps Support",Open,2026-11-27 19:59:55,2026-11-27 19:59:55,

@@ -1,0 +1,52 @@
+booking_id,customer_name,travel_agent,supplier_name,service_type,destination,booking_date,travel_date,booking_amount,booking_status,payment_status,voucher_status,supplier_confirmation,remarks
+BKG-1001,Vihaan Rao,TripNest,CloudWing Airlines,Hotel,Bangkok,2026-10-03,2026-12-24,58500.0,Confirmed,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1002,Kabir Shah,BlueMap Holidays,Aurora Stays,Holiday Package,Udaipur,2026-11-20,2026-12-17,27500.0,Confirmed,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1003,Reyansh Gupta,RouteCraft,Harbor Hotels,Holiday Package,Goa,2026-10-29,2027-01-10,75500.0,Pending,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1004,Kabir Shah,RouteCraft,Harbor Hotels,Holiday Package,Kochi,2026-10-11,2026-12-06,67000.0,Escalated,Paid,Issued,Awaiting,Synthetic demonstration record.
+BKG-1005,Vihaan Rao,Skyline Travels,CloudWing Airlines,Flight,Jaipur,2026-11-02,2027-01-15,70500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1006,Vihaan Rao,BlueMap Holidays,Saffron Tours,Flight,Udaipur,2026-11-12,2027-02-03,88000.0,Pending,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1007,Reyansh Gupta,TripNest,Harbor Hotels,Holiday Package,Bangkok,2026-10-08,2026-12-16,30500.0,Escalated,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1008,Tara Bose,RouteCraft,Aurora Stays,Holiday Package,Jaipur,2026-10-07,2026-11-24,31500.0,Confirmed,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1009,Vihaan Rao,Skyline Travels,Harbor Hotels,Hotel,Bangkok,2026-11-06,2026-11-22,42500.0,Confirmed,Pending,Issued,Confirmed,Synthetic demonstration record.
+BKG-1010,Isha Verma,TripNest,Aurora Stays,Flight,Jaipur,2026-10-05,2026-12-19,29500.0,Escalated,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1011,Isha Verma,Orbit Desk,Harbor Hotels,Flight,Udaipur,2026-11-20,2027-02-22,47500.0,Confirmed,Paid,Issued,Awaiting,Synthetic demonstration record.
+BKG-1012,Vihaan Rao,BlueMap Holidays,CloudWing Airlines,Holiday Package,Udaipur,2026-11-26,2026-12-26,20000.0,Confirmed,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1013,Vihaan Rao,RouteCraft,Aurora Stays,Hotel,Manali,2026-11-21,2026-12-16,66000.0,Confirmed,Pending,Issued,Confirmed,Synthetic demonstration record.
+BKG-1014,Aarav Mehta,BlueMap Holidays,Summit Escapes,Holiday Package,Jaipur,2026-11-05,2027-01-17,35500.0,Pending,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1015,Reyansh Gupta,Skyline Travels,Harbor Hotels,Flight,Kochi,2026-10-10,2026-11-02,50500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1016,Kabir Shah,Skyline Travels,Aurora Stays,Flight,Goa,2026-10-11,2026-10-18,62500.0,Pending,Paid,Issued,Awaiting,Synthetic demonstration record.
+BKG-1017,Arjun Nair,Orbit Desk,Aurora Stays,Flight,Goa,2026-11-04,2026-12-16,93500.0,Confirmed,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1018,Reyansh Gupta,RouteCraft,Aurora Stays,Holiday Package,Jaipur,2026-11-25,2027-02-24,15500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1019,Kabir Shah,Skyline Travels,Aurora Stays,Hotel,Goa,2026-11-05,2026-12-07,21500.0,Confirmed,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1020,Kabir Shah,BlueMap Holidays,Harbor Hotels,Flight,Udaipur,2026-11-01,2027-01-01,10000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1021,Anaya Iyer,Skyline Travels,Summit Escapes,Hotel,Bangkok,2026-10-05,2026-12-29,39000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1022,Arjun Nair,BlueMap Holidays,Harbor Hotels,Holiday Package,Singapore,2026-10-31,2026-11-20,27000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1023,Isha Verma,Orbit Desk,Harbor Hotels,Holiday Package,Kochi,2026-11-05,2026-12-12,88000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1024,Aarav Mehta,Skyline Travels,Summit Escapes,Hotel,Singapore,2026-11-06,2027-01-02,74500.0,Pending,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1025,Tara Bose,BlueMap Holidays,Saffron Tours,Hotel,Jaipur,2026-10-03,2026-12-03,43000.0,Confirmed,Pending,Pending,Awaiting,Synthetic demonstration record.
+BKG-1026,Kabir Shah,Skyline Travels,Saffron Tours,Holiday Package,Dubai,2026-10-16,2026-11-08,51000.0,Escalated,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1027,Tara Bose,BlueMap Holidays,Summit Escapes,Hotel,Bangkok,2026-11-01,2026-12-31,22000.0,Pending,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1028,Kabir Shah,BlueMap Holidays,CloudWing Airlines,Holiday Package,Kochi,2026-10-05,2026-11-26,23500.0,Escalated,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1029,Diya Kapoor,BlueMap Holidays,Saffron Tours,Flight,Dubai,2026-10-09,2027-01-16,69500.0,Confirmed,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1030,Arjun Nair,Orbit Desk,Summit Escapes,Holiday Package,Dubai,2026-11-13,2027-01-14,44500.0,Confirmed,Pending,Issued,Confirmed,Synthetic demonstration record.
+BKG-1031,Reyansh Gupta,RouteCraft,Saffron Tours,Holiday Package,Singapore,2026-10-05,2026-11-12,84500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1032,Tara Bose,Skyline Travels,Harbor Hotels,Hotel,Dubai,2026-11-27,2027-01-13,94000.0,Pending,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1033,Diya Kapoor,TripNest,Summit Escapes,Holiday Package,Kochi,2026-11-03,2026-11-28,75500.0,Pending,Paid,Pending,Awaiting,Synthetic demonstration record.
+BKG-1034,Tara Bose,BlueMap Holidays,Harbor Hotels,Hotel,Goa,2026-10-06,2026-10-22,37000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1035,Aarav Mehta,TripNest,Harbor Hotels,Flight,Dubai,2026-10-24,2027-01-03,26000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1036,Diya Kapoor,Skyline Travels,Harbor Hotels,Holiday Package,Jaipur,2026-11-16,2027-01-21,85500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1037,Isha Verma,RouteCraft,Harbor Hotels,Flight,Udaipur,2026-10-04,2026-12-12,39500.0,Confirmed,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1038,Kabir Shah,TripNest,Aurora Stays,Holiday Package,Udaipur,2026-11-21,2027-02-22,12000.0,Confirmed,Pending,Issued,Confirmed,Synthetic demonstration record.
+BKG-1039,Diya Kapoor,TripNest,Harbor Hotels,Hotel,Bangkok,2026-10-10,2026-10-28,66500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1040,Myra Patel,Skyline Travels,Summit Escapes,Flight,Bangkok,2026-10-09,2026-11-02,18000.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1041,Reyansh Gupta,TripNest,Saffron Tours,Hotel,Goa,2026-10-13,2026-11-12,64000.0,Confirmed,Paid,Issued,Awaiting,Synthetic demonstration record.
+BKG-1042,Aarav Mehta,Orbit Desk,CloudWing Airlines,Flight,Manali,2026-11-13,2026-12-08,70000.0,Confirmed,Paid,Pending,Confirmed,Synthetic demonstration record.
+BKG-1043,Tara Bose,RouteCraft,CloudWing Airlines,Hotel,Jaipur,2026-11-10,2026-12-15,87500.0,Pending,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1044,Reyansh Gupta,Orbit Desk,CloudWing Airlines,Flight,Bangkok,2026-10-06,2026-11-21,19500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1045,Tara Bose,Skyline Travels,CloudWing Airlines,Holiday Package,Dubai,2026-10-17,2027-01-23,34500.0,Confirmed,Pending,Issued,Awaiting,Synthetic demonstration record.
+BKG-1046,Isha Verma,Skyline Travels,Summit Escapes,Flight,Goa,2026-10-04,2026-12-23,20500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1047,Reyansh Gupta,Skyline Travels,Saffron Tours,Holiday Package,Goa,2026-10-19,2026-12-10,68000.0,Confirmed,Pending,Issued,Confirmed,Synthetic demonstration record.
+BKG-1048,Anaya Iyer,Orbit Desk,Aurora Stays,Holiday Package,Jaipur,2026-11-16,2027-02-13,27000.0,Confirmed,Paid,Issued,Awaiting,Synthetic demonstration record.
+BKG-1049,Isha Verma,Orbit Desk,Summit Escapes,Flight,Bangkok,2026-10-15,2026-11-18,78000.0,Confirmed,Pending,Pending,Awaiting,Synthetic demonstration record.
+BKG-1050,Kabir Shah,Skyline Travels,Aurora Stays,Flight,Dubai,2026-11-16,2026-12-09,82500.0,Confirmed,Paid,Issued,Confirmed,Synthetic demonstration record.
+BKG-1051,ghibn,shtravels,xstays,Flight,goa,2026-12-26,2026-12-30,4500.0,Confirmed,Paid,Issued,Confirmed,DONE

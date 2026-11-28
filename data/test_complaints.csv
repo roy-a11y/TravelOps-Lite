@@ -1,0 +1,21 @@
+complaint_id,complaint_text,expected_category,expected_priority
+TEST-001,My travel voucher has not arrived yet.,Voucher Delay,Medium
+TEST-002,Please resend my itinerary because I cannot find it.,Voucher Delay,Medium
+TEST-003,I need a refund because I cancelled my trip.,Refund Request,High
+TEST-004,Can I get my money back for the cancelled package?,Refund Request,High
+TEST-005,My card was charged twice for the same booking.,Payment Issue,High
+TEST-006,The UPI payment failed but money was deducted.,Payment Issue,High
+TEST-007,My payment is pending and I need help.,Payment Issue,High
+TEST-008,The supplier has not confirmed my hotel room.,Supplier Delay,High
+TEST-009,The airline confirmation is still awaited.,Supplier Delay,High
+TEST-010,The hotel has not confirmed our reservation.,Supplier Delay,High
+TEST-011,My booking failed after I submitted the form.,Booking Failure,High
+TEST-012,I am unable to complete the booking.,Booking Failure,High
+TEST-013,The app showed an error when I tried to book.,Booking Failure,High
+TEST-014,What time can I check in at the hotel?,General Inquiry,Low
+TEST-015,Can I add meals to my holiday package?,General Inquiry,Low
+TEST-016,Where can I find my booking reference?,General Inquiry,Low
+TEST-017,I want a refund for a cancelled flight.,Refund Request,High
+TEST-018,My e-ticket has not been issued.,Voucher Delay,Medium
+TEST-019,The transaction shows paid but the payment page failed.,Payment Issue,High
+TEST-020,Please cancel this booking and process my refund.,Refund Request,High
